@@ -1,7 +1,7 @@
 ---
 title: "Banana Pi's BPI-M2C Puts 5G on a $239 Board, but the BSP Isn't Done"
 seoTitle: "Banana Pi BPI-M2C Specs and Price: Unisoc UIS7885, 5G, 8 TOPS NPU, $239"
-date: 2026-11-30T03:07:36+09:00
+date: 2026-11-30T04:42:22+09:00
 slug: "embedded-banana-pi-bpi-m2c"
 summary: "Banana Pi is taking orders for the BPI-M2C: a Unisoc UIS7885 board with 4GB RAM, 128GB eMMC, a 5G modem and an 8 TOPS NPU for $239. We set it against Raspberry Pi 5 pricing and list what to check before putting it in field equipment."
 tags: ["SBC", "Global"]
@@ -10,7 +10,9 @@ cover:
   image: "/images/posts/embedded-banana-pi-bpi-m2c.en.png"
   alt: "Cover card: Banana Pi BPI-M2C $239, 8 cores, 4GB RAM, 8 TOPS NPU"
   relative: false
-draft: true
+draft: false
+reviewed: "2026-11-30"
+reviewNote: "Figures checked before publishing."
 ---
 
 Anyone who has bolted a cellular modem onto a Raspberry Pi 5 to get a SIM slot will see the appeal of a board that ships with 5G on an 85 × 56 mm footprint.

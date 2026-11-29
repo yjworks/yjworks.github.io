@@ -1,7 +1,7 @@
 ---
 title: "바나나파이 M2C, 239달러에 5G를 얹었고 BSP는 아직입니다"
 seoTitle: "바나나파이 BPI-M2C 스펙·가격: 유니SoC UIS7885 8코어·5G·NPU 8TOPS·239달러"
-date: 2026-11-30T03:07:36+09:00
+date: 2026-11-30T04:42:22+09:00
 slug: "embedded-banana-pi-bpi-m2c"
 summary: "바나나파이가 유니SoC UIS7885에 4GB 메모리, 128GB eMMC, 5G 모뎀, 8TOPS NPU를 올린 BPI-M2C를 239달러에 주문받기 시작했습니다. 라즈베리파이 5 가격 인상과 나란히 놓고, 현장 장비에 올릴 때 확인할 전원과 소프트웨어 지원을 정리했습니다."
 tags: ["SBC", "Global"]
@@ -10,7 +10,9 @@ cover:
   image: "/images/posts/embedded-banana-pi-bpi-m2c.ko.png"
   alt: "커버 카드: 바나나파이 BPI-M2C 239달러, 8코어, 메모리 4GB, NPU 8TOPS"
   relative: false
-draft: true
+draft: false
+reviewed: "2026-11-30"
+reviewNote: "수치 확인 후 발행"
 ---
 
 SIM 슬롯이 달린 보드가 필요해서 라즈베리파이 5와 모뎀 모듈을 따로 사 붙여 본 사람이라면, 처음부터 5G가 얹힌 85×56mm 보드가 반가울 겁니다.
