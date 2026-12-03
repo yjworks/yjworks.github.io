@@ -1,0 +1,5 @@
+{"kicker": "Dev Picks · Hugging Face", "date": "2026.12.04", "accent": "ai",
+ "stats": [{"value": "3B", "label": "Unlimited-SVG (활성 약 0.5B)"},
+           {"value": "95.8%", "label": "granite-docling 통합 점수"},
+           {"value": "1.24B", "label": "Mistral 임베딩 파라미터"},
+           {"value": "80.2", "label": "이미지 검색 점수"}]}

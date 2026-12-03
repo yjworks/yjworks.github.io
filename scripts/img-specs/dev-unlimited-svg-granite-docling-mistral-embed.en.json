@@ -1,0 +1,5 @@
+{"kicker": "Dev Picks · Hugging Face", "date": "Dec 4, 2026", "accent": "ai",
+ "stats": [{"value": "3B", "label": "Unlimited-SVG (~0.5B active)"},
+           {"value": "95.8%", "label": "granite-docling pooled score"},
+           {"value": "1.24B", "label": "Mistral embedder parameters"},
+           {"value": "80.2", "label": "image retrieval score"}]}
