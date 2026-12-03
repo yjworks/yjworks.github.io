@@ -1,7 +1,7 @@
 ---
 title: "This Week's Small Models All Read Images"
 seoTitle: "Unlimited-SVG, granite-docling-v2-2b and Mistral-Multimodal-Embed-1B: How to Run Them | Hugging Face Trending"
-date: 2026-12-04T03:06:10+09:00
+date: 2026-12-04T04:40:59+09:00
 slug: "dev-unlimited-svg-granite-docling-mistral-embed"
 summary: "From Hugging Face trending: Baidu's Unlimited-SVG turns images into SVG, IBM's granite-docling-v2-2b turns document pages into structured markup, and Mistral-Multimodal-Embed-1B puts images, video and text in one space. Licenses, sizes, run code and what to check before edge deployment."
 tags: ["Hugging Face"]
@@ -10,7 +10,8 @@ cover:
   image: "/images/posts/dev-unlimited-svg-granite-docling-mistral-embed.en.png"
   alt: "Cover card: Unlimited-SVG 3B (about 0.5B active), granite-docling-v2-2b 95.8% document conversion, Mistral-Multimodal-Embed-1B 1.24B with 80.2 image retrieval"
   relative: false
-draft: true
+draft: false
+reviewed: "2026-12-04"
 ---
 
 Turn a scan into structure, a drawing into editable vectors, and a photo library into something you can search with words: how many models does that take? On the [Hugging Face trending page](https://huggingface.co/models?sort=trending) on December 4, 2026 (KST), three models in the 1–3B range all take images as input. Sizes, licenses and code below come from each model card.

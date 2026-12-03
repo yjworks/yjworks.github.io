@@ -1,7 +1,7 @@
 ---
 title: "이번 주 소형 모델은 전부 이미지를 읽습니다"
 seoTitle: "Unlimited-SVG·granite-docling-v2-2b·Mistral-Multimodal-Embed-1B 사용법 | Hugging Face 트렌딩"
-date: 2026-12-04T03:06:10+09:00
+date: 2026-12-04T04:40:59+09:00
 slug: "dev-unlimited-svg-granite-docling-mistral-embed"
 summary: "Hugging Face 트렌딩에서 이미지를 SVG로 바꾸는 baidu Unlimited-SVG, 문서 페이지를 구조화 마크업으로 바꾸는 IBM granite-docling-v2-2b, 이미지·영상·텍스트를 한 공간에 넣는 Mistral-Multimodal-Embed-1B를 골라 라이선스와 크기, 실행 코드, 기기에 올릴 때 확인할 점을 정리했습니다."
 tags: ["Hugging Face"]
@@ -10,7 +10,8 @@ cover:
   image: "/images/posts/dev-unlimited-svg-granite-docling-mistral-embed.ko.png"
   alt: "커버 카드: Unlimited-SVG 3B(활성 약 0.5B), granite-docling-v2-2b 문서 변환 95.8%, Mistral-Multimodal-Embed-1B 1.24B·이미지 검색 80.2"
   relative: false
-draft: true
+draft: false
+reviewed: "2026-12-04"
 ---
 
 문서를 스캔해 구조로 바꾸고, 그림을 편집 가능한 벡터로 바꾸고, 사진을 말로 검색하려면 모델이 몇 개나 필요할까요? 2026년 12월 4일(KST) 기준 [Hugging Face 트렌딩](https://huggingface.co/models?sort=trending) 목록에는 파라미터 1~3B급 모델이 세 개 올라와 있고, 셋 다 입력이 이미지입니다. 크기, 라이선스, 실행 코드는 각 모델 카드에서 확인한 값입니다.
