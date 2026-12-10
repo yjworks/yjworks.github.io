@@ -1,0 +1,7 @@
+{"kicker": "Buying Guide · On-Device Models",
+ "date": "Dec 11, 2026",
+ "accent": "ai",
+ "stats": [{"value": "6", "label": "models of 4B or less compared"},
+           {"value": "1.24B", "label": "smallest (Mistral embed)"},
+           {"value": "3.34B", "label": "largest (Unlimited-OCR-2)"},
+           {"value": "131,072", "label": "longest context (MiniCPM5-2B)"}]}

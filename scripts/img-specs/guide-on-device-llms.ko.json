@@ -1,0 +1,7 @@
+{"kicker": "비교 가이드 · 온디바이스 모델",
+ "date": "2026.12.11",
+ "accent": "ai",
+ "stats": [{"value": "6종", "label": "비교한 4B 이하 모델"},
+           {"value": "1.24B", "label": "최소 크기 (Mistral 임베딩)"},
+           {"value": "3.34B", "label": "최대 크기 (Unlimited-OCR-2)"},
+           {"value": "131,072", "label": "최대 컨텍스트 (MiniCPM5-2B)"}]}
