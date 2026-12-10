@@ -1,8 +1,8 @@
 ---
 title: "On-Device Models: Check the License and the Input Before the Parameter Count"
 seoTitle: "On-Device AI Models Compared 2026: MiniCPM5-2B, LFM3-Omni-2B, Unlimited-OCR-2, granite-docling Size and License"
-date: 2026-12-11T03:06:22+09:00
-lastmod: 2026-12-11T03:06:22+09:00
+date: 2026-12-11T03:24:35+09:00
+lastmod: 2026-12-11T03:24:35+09:00
 slug: "on-device-llms"
 summary: "MiniCPM5-2B, LFM3-Omni-2B, Unlimited-OCR-2, Unlimited-SVG, granite-docling-v2-2b and Mistral-Multimodal-Embed-1B in one table: size, license, input and what's known about running them on a device. Updated when a new model trends."
 tags: ["Hugging Face"]
@@ -11,7 +11,8 @@ cover:
   image: "/images/posts/guide-on-device-llms.en.png"
   alt: "Guide card: six on-device models, smallest 1.24B (Mistral-Multimodal-Embed-1B), largest 3.34B (Unlimited-OCR-2), longest context 131,072 tokens (MiniCPM5-2B)"
   relative: false
-draft: true
+draft: false
+reviewed: "2026-12-11"
 ---
 With small models, "how many B" matters less than what goes in, what comes out, and whether the license lets you ship it. This page collects the models of 4B parameters or less that DigitalBrain has covered from Hugging Face trending into one table, and is updated when a new one shows up. Every number comes from the model cards cited in the linked deep dives; anything we couldn't confirm is marked TBC.
 

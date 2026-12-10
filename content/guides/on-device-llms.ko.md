@@ -1,8 +1,8 @@
 ---
 title: "온디바이스 모델, 파라미터보다 먼저 볼 것은 라이선스와 입력"
 seoTitle: "온디바이스 AI 모델 비교 2026: MiniCPM5-2B·LFM3-Omni-2B·Unlimited-OCR-2·granite-docling 크기·라이선스"
-date: 2026-12-11T03:06:22+09:00
-lastmod: 2026-12-11T03:06:22+09:00
+date: 2026-12-11T03:24:35+09:00
+lastmod: 2026-12-11T03:24:35+09:00
 slug: "on-device-llms"
 summary: "MiniCPM5-2B, LFM3-Omni-2B, Unlimited-OCR-2, Unlimited-SVG, granite-docling-v2-2b, Mistral-Multimodal-Embed-1B를 크기·라이선스·입력·기기 실행 정보 기준으로 한 표에 모았습니다. 새 모델이 트렌딩에 오르면 갱신합니다."
 tags: ["Hugging Face"]
@@ -11,7 +11,8 @@ cover:
   image: "/images/posts/guide-on-device-llms.ko.png"
   alt: "비교 가이드 카드: 온디바이스 모델 6종, 최소 1.24B(Mistral-Multimodal-Embed-1B), 최대 3.34B(Unlimited-OCR-2), 최대 컨텍스트 131,072토큰(MiniCPM5-2B)"
   relative: false
-draft: true
+draft: false
+reviewed: "2026-12-11"
 ---
 작은 모델은 "몇 B냐"보다 "무엇을 넣고 무엇을 받느냐", 그리고 "제품에 넣어도 되는 라이선스냐"에서 먼저 갈립니다. 이 페이지는 DigitalBrain이 Hugging Face 트렌딩에서 다룬 4B 이하 모델을 한 표에 모으고, 새 모델이 나오면 표와 판단 기준을 갱신합니다. 수치는 각 심층 글의 출처(모델 카드)에서 확인된 것이고, 확인되지 않은 칸은 "확인 필요"로 둡니다.
 
