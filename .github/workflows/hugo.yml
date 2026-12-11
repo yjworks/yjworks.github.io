@@ -79,15 +79,20 @@ jobs:
           echo "skip=$skip" >> "$GITHUB_OUTPUT"
           echo "event=${{ github.event_name }} hub_only=$HUB_ONLY skip=$skip"
 
-      - name: Install latest Hugo extended
+      - name: Install Hugo extended (< 0.156.0)
         if: steps.sources.outputs.skip != 'true'
         env:
           # 토큰 없이 부르면 공용 runner IP 의 한도(시간당 60번)에 걸려 403 으로 실패할 수 있다
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
+          # PaperMod 가 .Site.Data 를 쓰는데 Hugo v0.156.0 에서 제거됐다.
+          # 테마가 고쳐질 때까지 0.156.0 미만 중 가장 높은 정식 릴리스로 고정한다.
           TAG=$(curl -fsSL --retry 3 -H "Authorization: Bearer ${GH_TOKEN}" \
-            https://api.github.com/repos/gohugoio/hugo/releases/latest | jq -r .tag_name)
+            "https://api.github.com/repos/gohugoio/hugo/releases?per_page=100" \
+            | jq -r '[.[] | select(.prerelease==false) | .tag_name
+                      | select(test("^v0\\.(\\d+)\\.(\\d+)$"))
+                      | select((capture("^v0\\.(?<m>\\d+)\\.").m|tonumber) < 156)][0]')
           if [ -z "$TAG" ] || [ "$TAG" = "null" ]; then echo "::error::Hugo 최신 버전을 못 찾음"; exit 1; fi
           VER=${TAG#v}
           echo "Installing Hugo extended ${VER}"
