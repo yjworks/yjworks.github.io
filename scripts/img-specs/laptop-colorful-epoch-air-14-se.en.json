@@ -1,0 +1,7 @@
+{"kicker": "Deep Dive · Laptops · Global",
+ "date": "Dec 14, 2026",
+ "accent": "laptop",
+ "stats": [{"value": "888g", "label": "Weight"},
+           {"value": "14.85mm", "label": "Thickness"},
+           {"value": "55Wh", "label": "Battery"},
+           {"value": "$759", "label": "Price (pre-tax)"}]}
