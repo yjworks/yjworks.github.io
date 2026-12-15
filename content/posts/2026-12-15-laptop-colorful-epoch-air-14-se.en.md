@@ -1,7 +1,7 @@
 ---
 title: "Colorful's Epoch Air 14 SE: 888g, and the Screen Is What Gave"
 seoTitle: "Colorful Epoch Air 14 SE vs Acer Swift Blade 14: 888g, $759 Specs and Price"
-date: 2026-12-14T03:06:42+09:00
+date: 2026-12-15T15:19:39+09:00
 slug: "laptop-colorful-epoch-air-14-se"
 summary: "Colorful's 888g, 14-inch Epoch Air 14 SE launched December 11 at $759 before tax. Here are its specs next to the 799g Acer Swift Blade 14."
 tags: ["Laptop", "Global"]
@@ -10,7 +10,8 @@ cover:
   image: "/images/posts/laptop-colorful-epoch-air-14-se.en.png"
   alt: "Cover card: 888g weight, 14.85mm thickness, 55Wh battery, $759 before tax"
   relative: false
-draft: true
+draft: false
+reviewed: "2026-12-15"
 ---
 
 Once a 14-inch laptop gets under 1 kg, the useful question is no longer weight but what was cut to get there. For Colorful's Epoch Air 14 SE the answer is fairly clear.

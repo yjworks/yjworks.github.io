@@ -1,7 +1,7 @@
 ---
 title: "888g 에포크 에어 14 SE, 무게는 얻고 화면은 덜었다"
 seoTitle: "콜로풀 에포크 에어 14 SE vs 에이서 스위프트 블레이드 14 스펙·가격 비교: 888g·759달러"
-date: 2026-12-14T03:06:42+09:00
+date: 2026-12-15T15:19:39+09:00
 slug: "laptop-colorful-epoch-air-14-se"
 summary: "중국 콜로풀(COLORFUL)이 12월 11일 공개한 888g 14형 노트북 에포크 에어 14 SE의 스펙과 759달러 가격을, 799g 에이서 스위프트 블레이드 14와 나란히 놓고 정리했습니다."
 tags: ["Laptop", "Global"]
@@ -10,7 +10,8 @@ cover:
   image: "/images/posts/laptop-colorful-epoch-air-14-se.ko.png"
   alt: "커버 카드: 무게 888g, 두께 14.85mm, 배터리 55Wh, 가격 759달러(세전)"
   relative: false
-draft: true
+draft: false
+reviewed: "2026-12-15"
 ---
 
 1kg 아래 14형 노트북을 찾는다면 이제 무게 말고 무엇을 포기할지가 질문입니다. 콜로풀의 에포크 에어 14 SE는 그 답이 비교적 분명한 제품입니다.
