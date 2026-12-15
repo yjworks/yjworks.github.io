@@ -119,8 +119,11 @@ redirects += [f"/{p}/* {NEW}/{p}/:splat 301" for p in OLD_PREFIXES]
 # sw.js 는 옮기지 않는다 — 서비스 워커 스크립트가 리다이렉트되면 브라우저가 갱신을 거부해 옛 캐시가 남는다.
 MOVED = {"/clip-box/": "/tools/clip-box/", "/snap-box/": "/tools/snap-box/", "/games/": "/#t-game"}
 for g in ["2048", "breakout", "janggi", "kkodle", "minesweeper", "nonogram", "omok", "reversi",
-          "solitaire", "sudoku", "tetris", "yut"]:
+          "solitaire", "sudoku", "yut"]:
     MOVED[f"/games/games/{g}/"] = f"/tools/{g}/"
+# 테트리스는 상표 문제로 '블록 쌓기'(/tools/block-stack/)로 이름과 주소를 바꿨다(2026-12-15).
+MOVED["/games/games/tetris/"] = "/tools/block-stack/"
+MOVED["/tools/tetris/"] = "/tools/block-stack/"
 for old, new in MOVED.items():
     redirects += [f"{old} {new} 301", f"{old}index.html {new} 301", f"{old.rstrip('/')} {new} 301"]
 (out / "_redirects").write_text("\n".join(redirects) + "\n", encoding="utf-8")
