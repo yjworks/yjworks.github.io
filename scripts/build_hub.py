@@ -11,7 +11,9 @@
   (canonical + meta refresh 0초 + JS). 실제 이전은 _redirects 의 301 이 하고, 이 페이지는 대비책이다.
 - RSS 는 구독기가 meta refresh 를 따르지 않으므로 블로그 피드를 그대로 복사한다.
 - 이미 공유된 링크의 미리보기가 깨지지 않게 글 이미지와 기본 파일도 복사한다.
-- /games/, /kids-lab/ 같은 앱 경로는 각 저장소가 내보내므로 여기서 만들지 않는다.
+- 모든 기능은 /tools/<slug>/ (yjworks/tools 저장소)에 있다. 2026-12-15 에 딴짓 게임·클립박스·스냅박스를 tools 로 옮겼고,
+  옛 주소(/games/…, /clip-box/, /snap-box/)는 _redirects 의 301 로 새 주소에 보낸다.
+  키즈랩·AI 샷·천하삼분·꿈마을은 dibrain.dev 에서 뺐다(운영자가 다른 곳에서 연다).
 """
 import html, pathlib, shutil, sys
 
@@ -26,9 +28,8 @@ shutil.copytree(hub, out)
 # 빈 칸이 될 수 있고, 검색엔진도 도구 링크를 보지 못한다. 불러오지 못하면 비워 두고 JS 가 채운다.
 # 분류 순서와 주소 조각(#t-life 등)은 hub/index.html 스크립트의 GROUPS 와 같게 둔다.
 import json, os, urllib.request
-GROUPS = [("생활 계산", "life"), ("문서·텍스트", "docs"), ("PDF", "pdf"), ("사진 편집", "photo"), ("이미지 변환", "image"),
+GROUPS = [("생활 계산", "life"), ("게임", "game"), ("문서·텍스트", "docs"), ("PDF", "pdf"), ("사진 편집", "photo"), ("이미지 변환", "image"),
           ("오디오·영상", "media"), ("공부·집중", "focus"), ("모임·놀이", "play"), ("3D 프린팅", "3d")]
-FIXED_APPS = 5   # hub/index.html 에 직접 적어 둔 앱(키즈랩·AI 샷·딴짓·clip-box·snap-box). tools 저장소의 kind "app" 은 그 뒤에 붙는다.
 
 
 def tool_sections(tools):
@@ -61,18 +62,8 @@ def signature(tools):
     return " ".join(f'{t["slug"]}|{t.get("group", "")}|{t.get("kind", "tool")}|{t.get("name", "")}' for t in tools)
 
 
-def app_cards(apps):
-    e = html.escape
-    return "".join(
-        f'<a class="card" href="/tools/{e(t["slug"])}/" data-dyn="1">'
-        f'<img src="{e(t.get("icon") or "/tools/" + t["slug"] + "/icon.svg")}" alt="" loading="lazy">'
-        f'<div><p class="t">{e(t["name"])}</p><p class="d">{e(t.get("desc", ""))}</p></div></a>'
-        for t in apps)
-
-
-parts = {"<!--TOOLS-->": "", "<!--TOOL_CHIPS-->": "", "<!--TOOLS_COUNT-->": "", "<!--TOOLS_SLUGS-->": "",
-         "<!--APP_CARDS-->": "", "<!--APP_COUNT-->": str(FIXED_APPS),
-         "<!--TOOLS_NOTE-->": "모든 도구는 파일을 서버로 보내지 않고 브라우저 안에서만 처리합니다."}
+parts = {"<!--TOOLS-->": "", "<!--TOOL_CHIPS-->": "", "<!--TOOLS_SLUGS-->": "",
+         "<!--TOOLS_NOTE-->": "파일은 서버로 보내지 않고 브라우저 안에서만 처리합니다."}
 try:
     local = os.environ.get("HUB_TOOLS_REGISTRY")   # 로컬 시험용: tools 저장소의 dist/registry.json 경로
     if local:
@@ -80,16 +71,12 @@ try:
     else:
         with urllib.request.urlopen("https://dibrain.dev/tools/registry.json", timeout=15) as r:
             tools = json.load(r)
-    apps = [t for t in tools if t.get("kind") == "app"]
-    only_tools = [t for t in tools if t.get("kind") != "app"]
-    body, chips = tool_sections(only_tools)
+    body, chips = tool_sections(tools)
     parts.update({
-        "<!--TOOLS-->": body, "<!--TOOL_CHIPS-->": chips, "<!--TOOLS_COUNT-->": f"{len(only_tools)}개",
+        "<!--TOOLS-->": body, "<!--TOOL_CHIPS-->": chips,
         "<!--TOOLS_SLUGS-->": html.escape(signature(tools)),
-        "<!--APP_CARDS-->": app_cards(apps), "<!--APP_COUNT-->": str(FIXED_APPS + len(apps)),
-        "<!--TOOLS_NOTE-->": "모든 도구는 파일을 서버로 보내지 않고 브라우저 안에서만 처리합니다. <a href=\"/tools/\">도구 목록 페이지</a>",
     })
-    print(f"hub: {len(only_tools)} tools and {len(apps)} tool apps baked in")
+    print(f"hub: {len(tools)} pages baked in")
 except Exception as e:
     print(f"hub: tool registry not available ({e}); JS will fill it")
 idx = out / "index.html"
@@ -127,6 +114,15 @@ for page in sorted(blog.rglob("index.html")):
 # 목록에 없는 옛 블로그 경로(나중에 지운 글 등)는 앞부분이 같으면 블로그의 같은 경로로 보낸다.
 OLD_PREFIXES = ["2025", "2026", "2027", "en", "tags", "categories", "posts", "guides", "archives", "search", "about", "privacy", "page"]
 redirects += [f"/{p}/* {NEW}/{p}/:splat 301" for p in OLD_PREFIXES]
+
+# 2026-12-15: 딴짓 게임·클립박스·스냅박스를 /tools/ 로 옮겼다. 페이지 주소만 정확히 옮기고(splat 을 쓰지 않는다),
+# sw.js 는 옮기지 않는다 — 서비스 워커 스크립트가 리다이렉트되면 브라우저가 갱신을 거부해 옛 캐시가 남는다.
+MOVED = {"/clip-box/": "/tools/clip-box/", "/snap-box/": "/tools/snap-box/", "/games/": "/#t-game"}
+for g in ["2048", "breakout", "janggi", "kkodle", "minesweeper", "nonogram", "omok", "reversi",
+          "solitaire", "sudoku", "tetris", "yut"]:
+    MOVED[f"/games/games/{g}/"] = f"/tools/{g}/"
+for old, new in MOVED.items():
+    redirects += [f"{old} {new} 301", f"{old}index.html {new} 301", f"{old.rstrip('/')} {new} 301"]
 (out / "_redirects").write_text("\n".join(redirects) + "\n", encoding="utf-8")
 
 # 피드: 구독기가 계속 새 글을 받도록 블로그 피드를 그대로 둔다(링크는 이미 blog.dibrain.dev).
@@ -148,12 +144,22 @@ for f in ["og-default.png", "ads.txt"]:
     "Sitemap: https://dibrain.dev/sitemap.xml\nSitemap: https://dibrain.dev/tools/sitemap.xml\n"
     "Sitemap: https://blog.dibrain.dev/sitemap.xml\n",
     encoding="utf-8")
-# 첫 화면 + 앱. 도구는 /tools/sitemap.xml, 블로그는 blog.dibrain.dev/sitemap.xml 이 따로 있다.
-# 딴짓의 게임별 페이지는 사이트 빌드 때 받아 둔 games 빌드(_src/games/dist)에서 찾는다(없으면 목록만).
-HUB_URLS = ["/", "/kids-lab/", "/ai-shot/", "/games/", "/clip-box/", "/snap-box/"]
-games_dist = pathlib.Path(os.environ.get("HUB_GAMES_DIST", "_src/games/dist"))
-if (games_dist / "games").is_dir():
-    HUB_URLS += sorted(f"/games/games/{d.name}/" for d in (games_dist / "games").iterdir() if (d / "index.html").exists())
+# 첫 화면만. 계산기·게임 등 모든 페이지는 /tools/sitemap.xml, 블로그는 blog.dibrain.dev/sitemap.xml 이 따로 있다.
+HUB_URLS = ["/"]
+
+# 옛 딴짓(/games/)은 사이트 전체를 맡는 서비스 워커를 깔았다. 그 자리에 스스로 지우는 워커를 둬서,
+# 설치·방문했던 기기가 다음에 갱신을 확인할 때 옛 캐시를 지우고 물러나게 한다.
+KILL_SW = """/* 딴짓은 dibrain.dev/tools/ 로 옮겼다(2026-12-15). 옛 서비스 워커와 캐시를 지우고 물러난다. */
+self.addEventListener('install', () => self.skipWaiting());
+self.addEventListener('activate', (e) => {
+  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('games-')).map((k) => caches.delete(k))))
+    .then(() => self.registration.unregister())
+    .then(() => self.clients.matchAll({ type: 'window' }))
+    .then((cs) => cs.forEach((c) => c.navigate(c.url))));
+});
+"""
+(out / "games").mkdir(parents=True, exist_ok=True)
+(out / "games" / "sw.js").write_text(KILL_SW, encoding="utf-8")
 (out / "sitemap.xml").write_text(
     '<?xml version="1.0" encoding="UTF-8"?>\n'
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

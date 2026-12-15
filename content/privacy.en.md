@@ -6,7 +6,7 @@ ShowBreadCrumbs: false
 ShowReadingTime: false
 ---
 
-DigitalBrain ("this site", https://dibrain.dev/ with the apps and tools under it, and https://blog.dibrain.dev/) respects your privacy. This policy explains what information is collected when you visit this site, how it is used, and the choices you have.
+DigitalBrain ("this site", https://dibrain.dev/ with the pages under it, and https://blog.dibrain.dev/) respects your privacy. This policy explains what information is collected when you visit this site, how it is used, and the choices you have.
 
 ## 1. Information We Collect
 
@@ -44,7 +44,7 @@ This site may use Google Analytics to analyze visitor statistics.
 
 - Google Analytics uses cookies to collect information about how visitors use this site. That information is transmitted to and stored on Google's servers.
 - The collected information is used only to understand site usage and improve the content.
-- It applies to the blog, the dibrain.dev front page, the tools and the apps (딴짓, AI 샷, 클립박스, 스냅박스). Only usage information such as the pages visited and the referrer is sent; the photos, videos, files and records you work with in the tools and apps are never sent. It does not apply to 키즈랩 (Kids Lab, section 8).
+- It applies to the blog, the dibrain.dev front page and the pages under it (calculators, documents, photos, video and games). Only usage information such as the pages visited and the referrer is sent; the photos, videos, files and records you work with on those pages are never sent.
 - You can opt out by installing the [Google Analytics Opt-out Browser Add-on](https://tools.google.com/dlpage/gaoptout).
 
 ## 5. How Information Is Used
@@ -65,9 +65,7 @@ Posts on this site contain links to external sites such as manufacturer pages, n
 
 ## 8. Children's Privacy
 
-The blog and the tools are not directed at children under 14 and do not knowingly collect personal information from children.
-
-The one exception is **Kids Lab** (https://dibrain.dev/kids-lab/), a learning app made for children. Kids Lab carries no ads and no analytics (no Google AdSense, no Google Analytics) and sends nothing to any server. Learning progress stays in that device's browser storage and is removed when browser data is cleared.
+The blog and the dibrain.dev pages are not directed at children under 14 and do not knowingly collect personal information from children.
 
 ## 9. Changes to This Policy
 
@@ -82,3 +80,4 @@ For privacy-related questions, please contact:
 
 - Effective date: September 2, 2026
 - Revised: September 28, 2026 (Google Analytics now covers the apps)
+- Revised: December 15, 2026 (the apps were merged into the dibrain.dev pages and Kids Lab was removed from dibrain.dev)

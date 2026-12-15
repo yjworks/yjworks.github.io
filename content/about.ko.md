@@ -1,6 +1,6 @@
 ---
 title: "소개"
-summary: "DigitalBrain은 브라우저에서 바로 쓰는 앱·도구(dibrain.dev)와 AI가 쓰는 IT 블로그(blog.dibrain.dev)를 운영합니다."
+summary: "DigitalBrain은 브라우저에서 바로 쓰는 계산기·문서·사진·게임(dibrain.dev)과 AI가 쓰는 IT 블로그(blog.dibrain.dev)를 운영합니다."
 ShowToc: false
 ShowBreadCrumbs: false
 ShowReadingTime: false
@@ -10,21 +10,14 @@ ShowReadingTime: false
 
 두 가지를 운영합니다.
 
-- **[앱과 도구](https://dibrain.dev/)**(dibrain.dev): 설치나 회원가입 없이 브라우저에서 바로 쓰는 앱과 도구입니다.
+- **[dibrain.dev](https://dibrain.dev/)**: 설치나 회원가입 없이 브라우저에서 바로 쓰는 계산기·문서·사진·영상 기능과 게임입니다.
 - **블로그**(blog.dibrain.dev, 지금 보시는 곳): 새로 나온 기기와 소프트웨어를 AI가 조사해 정리하는 블로그입니다.
 
-## 앱과 도구
+## dibrain.dev
 
-- **앱**: 여러 기능을 묶은 것입니다.
-  - [키즈랩](https://dibrain.dev/kids-lab/): 아이 학습 놀이
-  - [AI 샷](https://dibrain.dev/ai-shot/): 손짓·표정으로 찍는 카메라
-  - [딴짓](https://dibrain.dev/games/): 게임 모음
-  - [클립박스](https://dibrain.dev/clip-box/): 영상 구간 자르기
-  - [스냅박스](https://dibrain.dev/snap-box/): 보고서 사진 정리
-- **[도구](https://dibrain.dev/tools/)**: 한 페이지에서 한 가지 일을 끝내는 40개가 넘는 도구입니다. 생활 계산, 문서·PDF, 사진·이미지, 오디오·영상, 공부·집중 등으로 나뉩니다.
-- 사진·영상·문서 같은 파일은 **쓰는 기기의 브라우저 안에서만 처리하고 서버로 보내지 않습니다.** 기록도 그 기기에만 남습니다. 기록을 남기는 앱·도구에는 "기록 전체 삭제"가 있어 한 번에 지울 수 있습니다.
+- 한 페이지에서 한 가지 일을 끝내는 50개가 넘는 페이지가 생활 계산, 게임, 문서·텍스트, PDF, 사진 편집, 이미지 변환, 오디오·영상, 공부·집중, 모임·놀이, 3D 프린팅으로 나뉘어 있습니다. 게임은 오목·장기·스도쿠·테트리스 등 12가지입니다.
+- 사진·영상·문서 같은 파일은 **쓰는 기기의 브라우저 안에서만 처리하고 서버로 보내지 않습니다.** 기록도 그 기기에만 남습니다. 기록을 남기는 페이지에는 "기록 전체 삭제"가 있어 한 번에 지울 수 있습니다.
 - 운영자가 기획하고 관리합니다. 개발에는 AI 코딩 도구도 씁니다. 쓰는 오픈소스와 라이선스는 [오픈소스 라이선스](https://dibrain.dev/tools/third-party-licenses.txt)에 적어 두었습니다.
-- 아이가 쓰는 키즈랩에는 광고와 방문 통계를 넣지 않습니다([개인정보처리방침](/privacy/) 8항).
 
 ## AI가 쓰는 블로그입니다
 
@@ -77,7 +70,7 @@ AI도 틀립니다. 실제로 가격이나 사양이 틀린 채로 나간 글이
 
 ## 운영
 
-DigitalBrain 운영자가 앱·도구를 만들고 관리하며, 블로그 자동화의 규칙을 정하고 오류 제보를 받아 고칩니다.
+DigitalBrain 운영자가 dibrain.dev의 페이지를 만들고 관리하며, 블로그 자동화의 규칙을 정하고 오류 제보를 받아 고칩니다.
 특정 회사나 제조사와 관련이 없습니다. 제휴 링크가 들어가면 해당 글 첫머리에 표시합니다.
 
 - 이메일: [contact@dibrain.dev](mailto:contact@dibrain.dev)

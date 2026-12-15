@@ -1,4 +1,4 @@
-baseURL = "https://blog.dibrain.dev/"   # dibrain.dev 는 앱·도구 첫 화면(hub/), 블로그는 하위 주소
+baseURL = "https://blog.dibrain.dev/"   # dibrain.dev 는 계산기·게임 등 첫 화면(hub/), 블로그는 하위 주소
 title = "DigitalBrain 블로그"
 copyright = "© DigitalBrain"   # 허브·도구·앱과 같은 표기
 theme = "PaperMod"
@@ -153,7 +153,7 @@ buildExpired = false
         weight = 50
       [[languages.ko.menu.main]]
         identifier = "hub"
-        name = "앱·도구"
+        name = "계산기·게임"
         url = "https://dibrain.dev/"
         weight = 1
 
@@ -206,7 +206,7 @@ buildExpired = false
         weight = 50
       [[languages.en.menu.main]]
         identifier = "hub"
-        name = "Apps & Tools"
+        name = "Calculators & Games"
         url = "https://dibrain.dev/"
         weight = 1
 
