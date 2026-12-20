@@ -1,7 +1,7 @@
 ---
 title: "Xiaomi Watch 6 Packs 1,200mAh in Titanium, but eSIM Is China-Only"
 seoTitle: "Xiaomi Watch 6 vs Watch 5 Specs & Price: 1,200mAh, Titanium, 21 Days, 2,499 Yuan"
-date: 2026-12-21T03:06:07+09:00
+date: 2026-12-21T07:51:09+09:00
 slug: "wearable-xiaomi-watch-6"
 summary: "Xiaomi unveiled the Watch 6 in China on December 10. We compare it with the Watch 5 on battery, endurance, materials, weight and China pricing. No global or Korea release has been announced."
 tags: ["Wearable", "Global"]
@@ -10,7 +10,8 @@ cover:
   image: "/images/posts/wearable-xiaomi-watch-6.en.png"
   alt: "Cover card: Xiaomi Watch 6 1,200mAh battery, up to 21 days in power-saving mode, 47g, from 2,499 yuan in China"
   relative: false
-draft: true
+draft: false
+reviewed: "2026-12-21"
 ---
 
 Can a watch grow its battery from 930mAh to 1,200mAh and still get lighter? On paper, the Xiaomi Watch 6 says yes, and titanium is the reason.

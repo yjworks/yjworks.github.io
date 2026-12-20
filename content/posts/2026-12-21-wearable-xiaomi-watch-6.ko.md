@@ -1,7 +1,7 @@
 ---
 title: "샤오미 워치6, 1,200mAh에 티타늄을 얹었지만 eSIM은 중국판 몫"
 seoTitle: "샤오미 워치6 vs 워치5 스펙·가격 비교: 1,200mAh·티타늄·21일·2,499위안"
-date: 2026-12-21T03:06:07+09:00
+date: 2026-12-21T07:51:09+09:00
 slug: "wearable-xiaomi-watch-6"
 summary: "12월 10일 중국에서 공개된 샤오미 워치6를 워치5와 배터리 용량, 지속시간, 소재, 무게, 중국 가격 기준으로 비교했습니다. 글로벌 출시와 국내 판매는 확인되지 않았습니다."
 tags: ["Wearable", "Global"]
@@ -10,7 +10,8 @@ cover:
   image: "/images/posts/wearable-xiaomi-watch-6.ko.png"
   alt: "커버 카드: 샤오미 워치6 배터리 1,200mAh, 절전 모드 최대 21일, 47g, 중국 가격 2,499위안부터"
   relative: false
-draft: true
+draft: false
+reviewed: "2026-12-21"
 ---
 
 배터리를 930mAh에서 1,200mAh로 키우면서 무게는 오히려 줄일 수 있을까요? 샤오미 워치6의 공개된 스펙은 이 질문에 "티타늄 케이스로 가능했다"고 답합니다.
