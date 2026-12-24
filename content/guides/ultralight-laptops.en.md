@@ -1,8 +1,8 @@
 ---
 title: "Ultralight 14-inch Laptops: What You Give Up After Weight"
 seoTitle: "Ultralight 14-inch Laptops Compared 2026: Acer Swift Blade 14, Colorful Epoch Air 14 SE, LG gram AI 14"
-date: 2026-12-25T03:06:09+09:00
-lastmod: 2026-12-25T03:06:09+09:00
+date: 2026-12-25T07:33:54+09:00
+lastmod: 2026-12-25T07:33:54+09:00
 slug: "ultralight-laptops"
 summary: "Acer Swift Blade 14, Colorful Epoch Air 14 SE and LG gram AI 2026 14-inch in one table: weight, thickness, display, battery, price and availability. Updated when a new ultralight 14-inch laptop launches."
 tags: ["Laptop"]
@@ -11,7 +11,8 @@ cover:
   image: "/images/posts/guide-ultralight-laptops.en.png"
   alt: "Guide card: three ultralight 14-inch laptops, lightest 799g (Swift Blade 14), largest battery 61.2Wh (gram AI 2026 14), lowest price $759 (Epoch Air 14 SE)"
   relative: false
-draft: true
+draft: false
+reviewed: "2026-12-25"
 ---
 
 On a 14-inch laptop near 1kg, every gram you shave costs you battery or screen. This page collects the ultralight 14-inch laptops DigitalBrain has covered in one table, and we update the table and the buying logic when a new model arrives. Every figure comes from the sources in the deep dives; anything unconfirmed is marked TBC.
