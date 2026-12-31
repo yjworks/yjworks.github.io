@@ -1,0 +1,5 @@
+{"kicker": "Dev Picks · Hugging Face", "date": "Jan 1, 2027", "accent": "ai",
+ "stats": [{"value": "36.0 MiB", "label": "TinyASR Korean pack"},
+           {"value": "7.58 GiB", "label": "MiniCPM-o 5.5 optimized memory"},
+           {"value": "94.6", "label": "Dory2.0 AIME25, 4 loops"},
+           {"value": "30.1", "label": "Dory2.0 Terminal-Bench 2.1, 4 loops"}]}

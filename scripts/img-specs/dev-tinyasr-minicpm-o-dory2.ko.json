@@ -1,0 +1,5 @@
+{"kicker": "Dev Picks · Hugging Face", "date": "2027.01.01", "accent": "ai",
+ "stats": [{"value": "36.0MiB", "label": "TinyASR 한국어 팩"},
+           {"value": "7.58GiB", "label": "MiniCPM-o 5.5 최적화 메모리"},
+           {"value": "94.6", "label": "Dory2.0 4루프 AIME25"},
+           {"value": "30.1", "label": "Dory2.0 4루프 Terminal-Bench 2.1"}]}
